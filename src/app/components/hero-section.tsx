@@ -57,7 +57,7 @@ function GridPattern() {
 
 export function HeroSection() {
   return (
-    <section className="relative min-h-screen overflow-hidden bg-white">
+    <section id="hero" className="relative min-h-screen overflow-hidden bg-white">
       <div className="container mx-auto grid min-h-screen items-center gap-12 px-6 py-16 lg:grid-cols-2 lg:gap-8 lg:py-0">
         <div className="z-10 space-y-8">
           <h1 className="text-5xl leading-[0.95] tracking-tight text-neutral-900 md:text-6xl lg:text-7xl xl:text-8xl">
@@ -94,9 +94,9 @@ export function HeroSection() {
           <div className="relative">
             <Image
               src="/hero-sphere.svg"
-              alt="3D Metallic Sphere"
-              width={10000}
-              height={10000}
+              alt="3D Metallic Sphere representing digital innovation"
+              width={600}
+              height={600}
               className="relative z-10 h-auto w-full max-w-md lg:max-w-lg xl:max-w-xl"
               priority
             />

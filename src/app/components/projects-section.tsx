@@ -34,7 +34,7 @@ export function ProjectsSection() {
   const project = projects[currentIndex];
 
   return (
-    <section className="bg-neutral-100 py-20 lg:py-28 overflow-hidden">
+    <section id="progetti" className="bg-neutral-100 py-20 lg:py-28 overflow-hidden">
       <div className="container mx-auto px-6">
         {/* Section Header */}
         <div className="mb-16 flex flex-col justify-between gap-8 lg:mb-20 lg:flex-row lg:items-start">

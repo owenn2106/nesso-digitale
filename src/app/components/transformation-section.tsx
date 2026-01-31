@@ -23,7 +23,7 @@ const valuePropositions = [
 
 export function TransformationSection() {
   return (
-    <section className="bg-white py-20 lg:py-28">
+    <section id="trasformazione" className="bg-white py-20 lg:py-28">
       <div className="container mx-auto px-6">
         {/* Section Header */}
         <div className="mb-16 flex flex-col justify-between gap-8 lg:mb-20 lg:flex-row lg:items-start">

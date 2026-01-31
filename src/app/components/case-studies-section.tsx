@@ -20,7 +20,7 @@ const caseStudies = [
 
 export function CaseStudiesSection() {
   return (
-    <section className="bg-white py-20 lg:py-28">
+    <section id="case-studies" className="bg-white py-20 lg:py-28">
       <div className="container mx-auto px-6">
         {/* Section Header */}
         <div className="mb-12 flex flex-col justify-between gap-8 lg:mb-16 lg:flex-row lg:items-start">

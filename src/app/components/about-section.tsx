@@ -2,7 +2,7 @@ import Image from "next/image";
 
 export function AboutSection() {
   return (
-    <section className="bg-neutral-100 py-20 lg:py-28">
+    <section id="chi-siamo" className="bg-neutral-100 py-20 lg:py-28">
       <div className="container mx-auto px-6">
         {/* Section Header */}
         <h2 className="mb-12 text-3xl font-bold tracking-tight text-neutral-900 md:text-4xl lg:mb-16 lg:text-5xl">

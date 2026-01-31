@@ -2,7 +2,7 @@ import { ArrowUpRight } from "lucide-react";
 
 export function CollaborationCTASection() {
   return (
-    <section className="bg-white py-20 lg:py-28">
+    <section id="contatti" className="bg-white py-20 lg:py-28">
       <div className="container mx-auto px-6">
         {/* CTA Card */}
         <div className="relative overflow-hidden rounded-3xl border-2 border-blue bg-neutral-100">
